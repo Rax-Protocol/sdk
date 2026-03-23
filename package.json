@@ -1,0 +1,42 @@
+{
+  "name": "@rax-protocol/sdk",
+  "version": "0.1.0",
+  "description": "Lightweight JavaScript SDK for reading RAX vault data on-chain via viem",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src"
+  ],
+  "keywords": [
+    "rax",
+    "defi",
+    "vault",
+    "erc4626",
+    "base",
+    "viem"
+  ],
+  "author": "Rax Protocol",
+  "license": "MIT",
+  "homepage": "https://app.raxprotocol.xyz",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Rax-Protocol/sdk.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Rax-Protocol/sdk/issues"
+  },
+  "peerDependencies": {
+    "viem": ">=2.0.0"
+  },
+  "peerDependenciesMeta": {
+    "viem": {
+      "optional": false
+    }
+  },
+  "devDependencies": {
+    "viem": "^2.0.0"
+  }
+}
